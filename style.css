@@ -1,0 +1,123 @@
+.well{
+		width: 100%;
+		height: 100px;
+		font-family: sans-serif;
+	}
+	.navbar{
+		width: 97%;
+		height: auto;
+		margin-left: 35px;
+	}
+	.logo{
+		color: #ff72000;
+		font-size: 40px;
+		font-family: cursive;
+		float: left;
+		padding-top:.6% ;
+		cursor: pointer;
+
+	}
+	.menu{
+		width: 600px;
+		float: left;
+		height: 70px;
+	}
+	ul{
+		float: left;
+		display: flex;
+		padding-top: 30px;
+		justify-content: center;
+		align-items: center;
+		margin-left: 14%;
+	}
+	ul li{
+		list-style: none;
+		margin-left: 60px;
+		font-size: 16px;
+	}
+	ul li a{
+		text-decoration: none;
+		color: bl;
+		font-size: 20px;
+		font-family:arial;
+		font-weight: bold;
+	}
+	ul li a:hover{
+		color: red;
+
+	}
+	.Tittle{
+		position: absolute;
+		top: 40%;
+		left: 50%;
+		transform: translate(-50%,-50%);
+	}
+	body{
+		background-image: url(hh.jfif);
+		background-repeat: no-repeat;
+		background-size: 100%;
+	}
+	.Tittle h1{
+		cursor: pointer;
+		font-family: cursive;
+		color: black;
+		font-size: 85px;
+	}
+	.button{
+		position: absolute;
+		top: 52%;
+		left: 50%;
+		transform: translate(-50%,-50%);
+	}
+	
+	
+	.btn{
+		color: red;
+		padding: 5px 20px;
+		font-size: 18px;
+		text-decoration: none;
+		border: 1px solid black;
+	}
+	.search{
+		width: 330px;
+		height: 62px;
+		float: left;
+		margin-left: 270px;
+		margin-top: 20px;
+
+	}
+	.srch{
+		font-size: 10px;
+		font-family: times new roman;
+		width: 200px;
+		height: 62px;
+		background: transparent;
+		border: solid orange;
+		margin-top: 13px;
+		color: white;
+		border-right: n 
+		one;
+		font-size: 16px;
+		float: left;
+		padding: 10px;
+		border-bottom-left-radius: 5px;
+		border-top-left-radius: 5px;
+	}
+	.btn{
+		width: 100px;
+		height: 60px;
+		background: black;
+		border: 2px solid blue;
+		margin-top: 15px;
+		color: white;
+		font-size: 15px;
+		border-bottom-right-radius: 5px;
+		border-bottom-right-radius: 5px;
+	}
+	.btn:focus{
+		outline: none;
+	}
+	.srch:focus{
+		outline: none;
+	}
+
